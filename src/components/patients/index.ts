@@ -1,0 +1,1 @@
+export { PatientsListComponent } from './PatientsListComponent';
